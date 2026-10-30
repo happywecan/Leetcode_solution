@@ -57,6 +57,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | Easy | [SQL](solutions/sql/easy/p0619_biggest_single_number.sql) |
 | 620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | Easy | [SQL](solutions/sql/easy/p0620_not_boring_movies.sql) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Java](solutions/java/easy/P0704_BinarySearch.java) |
+| 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | [Java](solutions/java/easy/P0709_ToLowerCase.java) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [Python](solutions/python/easy/p0876_middle_of_the_linked_list.py) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Java](solutions/java/easy/P0977_SquaresOfASortedArray.java) |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | [SQL](solutions/sql/easy/p1068_product_sales_analysis_i.sql) |
@@ -64,6 +65,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | [SQL](solutions/sql/easy/p1251_average_selling_price.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | [SQL](solutions/sql/easy/p1280_students_and_examinations.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | [SQL](solutions/sql/easy/p1581_customer_who_visited_but_did_not_make_any_transactions.sql) |
+| 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | [SQL](solutions/sql/easy/p1667_fix_names_in_a_table.sql) |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [SQL](solutions/sql/easy/p1683_invalid_tweets.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | [SQL](solutions/sql/easy/p1757_recyclable_and_low_fat_products.sql) |
 
