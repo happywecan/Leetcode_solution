@@ -34,6 +34,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Python](solutions/python/easy/p0035_search_insert_position.py) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [Java](solutions/java/easy/P0058_LengthOfLastWord.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [Java](solutions/java/easy/P0066_PlusOne.java) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | [Java](solutions/java/easy/P0067_AddBinary.java) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | [Java](solutions/java/easy/P0088_MergeSortedArray.java) |
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | [Java](solutions/java/easy/P0118_PascalsTriangle.java) |
 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | [Java](solutions/java/easy/P0119_PascalsTriangleII.java) |
