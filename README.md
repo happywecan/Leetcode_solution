@@ -64,6 +64,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/sql/easy/p1148_article_views_i.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | [SQL](solutions/sql/easy/p1251_average_selling_price.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | [SQL](solutions/sql/easy/p1280_students_and_examinations.sql) |
+| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | [SQL](solutions/sql/easy/p1527_patients_with_a_condition.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | [SQL](solutions/sql/easy/p1581_customer_who_visited_but_did_not_make_any_transactions.sql) |
 | 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | [SQL](solutions/sql/easy/p1667_fix_names_in_a_table.sql) |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [SQL](solutions/sql/easy/p1683_invalid_tweets.sql) |
