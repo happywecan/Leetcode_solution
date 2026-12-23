@@ -72,6 +72,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | [SQL](solutions/sql/easy/p1667_fix_names_in_a_table.sql) |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [SQL](solutions/sql/easy/p1683_invalid_tweets.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | [SQL](solutions/sql/easy/p1757_recyclable_and_low_fat_products.sql) |
+| 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | [SQL](solutions/sql/easy/p2356_number_of_unique_subjects_taught_by_each_teacher.sql) |
 
 ## Daily Workflow
 
