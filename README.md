@@ -51,6 +51,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Python](solutions/python/easy/p0283_move_zeroes.py) / [Java](solutions/java/easy/P0283_MoveZeroes.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [Python](solutions/python/easy/p0344_reverse_string.py) / [Java](solutions/java/easy/P0344_ReverseString.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [Java](solutions/java/easy/P0387_FirstUniqueCharacterInAString.java) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Java](solutions/java/easy/P0392_IsSubsequence.java) |
 | 511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) | Easy | [SQL](solutions/sql/easy/p0511_game_play_analysis_i.sql) |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | [SQL](solutions/sql/easy/p0584_find_customer_referee.sql) |
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | [SQL](solutions/sql/easy/p0595_big_countries.sql) |
