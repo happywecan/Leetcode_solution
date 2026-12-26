@@ -50,6 +50,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Python](solutions/python/easy/p0242_valid_anagram.py) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Python](solutions/python/easy/p0283_move_zeroes.py) / [Java](solutions/java/easy/P0283_MoveZeroes.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [Python](solutions/python/easy/p0344_reverse_string.py) / [Java](solutions/java/easy/P0344_ReverseString.java) |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | [Java](solutions/java/easy/P0383_RansomNote.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [Java](solutions/java/easy/P0387_FirstUniqueCharacterInAString.java) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Java](solutions/java/easy/P0392_IsSubsequence.java) |
 | 511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) | Easy | [SQL](solutions/sql/easy/p0511_game_play_analysis_i.sql) |
@@ -67,6 +68,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/sql/easy/p1148_article_views_i.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | [SQL](solutions/sql/easy/p1251_average_selling_price.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | [SQL](solutions/sql/easy/p1280_students_and_examinations.sql) |
+| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | [SQL](solutions/sql/easy/p1378_replace_employee_id_with_the_unique_identifier.sql) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Java](solutions/java/easy/P1480_RunningSumOf1dArray.java) |
 | 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | [SQL](solutions/sql/easy/p1527_patients_with_a_condition.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | [SQL](solutions/sql/easy/p1581_customer_who_visited_but_did_not_make_any_transactions.sql) |
