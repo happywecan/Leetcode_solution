@@ -48,6 +48,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | [Java](solutions/java/easy/P0205_IsomorphicStrings.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Python](solutions/python/easy/p0217_contains_duplicate.py) / [Java](solutions/java/easy/P0217_ContainsDuplicate.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Python](solutions/python/easy/p0242_valid_anagram.py) |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [Java](solutions/java/easy/P0268_MissingNumber.java) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Python](solutions/python/easy/p0283_move_zeroes.py) / [Java](solutions/java/easy/P0283_MoveZeroes.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [Python](solutions/python/easy/p0344_reverse_string.py) / [Java](solutions/java/easy/P0344_ReverseString.java) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | [Java](solutions/java/easy/P0383_RansomNote.java) |
@@ -64,6 +65,7 @@ scripts/new_problem.py   Creates a daily note and solution template
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | [Java](solutions/java/easy/P0709_ToLowerCase.java) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [Python](solutions/python/easy/p0876_middle_of_the_linked_list.py) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Java](solutions/java/easy/P0977_SquaresOfASortedArray.java) |
+| 1050 | [Actors and Directors Who Cooperated At Least Three Times](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/) | Easy | [SQL](solutions/sql/easy/p1050_actors_and_directors_who_cooperated_at_least_three_times.sql) |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | [SQL](solutions/sql/easy/p1068_product_sales_analysis_i.sql) |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/sql/easy/p1148_article_views_i.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | [SQL](solutions/sql/easy/p1251_average_selling_price.sql) |
